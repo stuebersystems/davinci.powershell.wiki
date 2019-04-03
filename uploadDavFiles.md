@@ -24,7 +24,7 @@ Das Skript `uploadDavFiles.ps1` kopiert eine DAVINCI-Datei und die DAVINCI-User-
 
 Lege eine Kopie der Datei `uploadDavFiles.params.template.json` an, editiere den Inhalt und speichere die Datei unter dem Namen `uploadDavFiles.params.json`. 
 
-Das Ergebnis das Hochladen via FTP könnte wie folgt aussehen:
+Das Ergebnis des Hochladens via FTP könnte wie folgt aussehen:
 
 ```json
 {
@@ -52,7 +52,7 @@ Das Ergebnis das Hochladen via FTP könnte wie folgt aussehen:
 }
 ```
 
-Das Ergebnis das Hochladen via WebDAV könnte wie folgt aussehen:
+Das Ergebnis des Hochladens via WebDAV könnte wie folgt aussehen:
 
 ```json
 {
