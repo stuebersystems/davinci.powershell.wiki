@@ -94,7 +94,7 @@ Zunächst musst Du die Windows Powershell starten:
 
 Das Hochladen der DAVINCI-Dateien kann automatisiert werden. Beispiel:
 
-1. Lege dazu in der Windows-Aufgabenplanung eine neue Aufgabe und plane diese zeitlich (z.B. täglich, jeden Wochentag ab 08:00, Wiederholung alle 15 min).
+1. Lege dazu in der Windows-Aufgabenplanung eine neue Aufgabe an und plane diese zeitlich (z.B. täglich, jeden Wochentag ab 08:00, Wiederholung alle 15 min).
 
 2. Lege die zugehörige Aktion mit folgenden Parametern fest:
 
