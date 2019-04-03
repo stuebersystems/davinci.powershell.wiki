@@ -34,8 +34,8 @@ Das Ergebnis könnte wie folgt aussehen:
       "From" : "powershell@example.de",
       "To" : "admin@example.de",
       "SmtpServer" : "smtp.example.de",
-      "SmtpUserName" : "myUserName2",
-      "SmtpPassword" : "myUserName2",
+      "SmtpUserName" : "myUserName",
+      "SmtpPassword" : "myPassword",
       "UseSsl" : true
    }
 }
