@@ -46,7 +46,7 @@ Das Ergebnis das Hochladen via FTP könnte wie folgt aussehen:
       "To" : "admin@example.de",
       "SmtpServer" : "smtp.example.de",
       "SmtpUserName" : "myUserName2",
-      "SmtpPassword" : "myUserName2",
+      "SmtpPassword" : "myPassword2",
       "UseSsl" : true
    }
 }
@@ -74,7 +74,7 @@ Das Ergebnis das Hochladen via WebDAV könnte wie folgt aussehen:
       "To" : "admin@example.de",
       "SmtpServer" : "smtp.example.de",
       "SmtpUserName" : "myUserName2",
-      "SmtpPassword" : "myUserName2",
+      "SmtpPassword" : "myPassword2",
       "UseSsl" : true
    }
 }
