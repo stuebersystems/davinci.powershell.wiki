@@ -43,7 +43,7 @@ Das Ergebnis könnte wie folgt aussehen:
 
 ## Aufruf
 
-Zunächst musst Du die Windows Powershell starten:
+Zunächst musst Du die Windows Powershell (als Administrator) starten:
 
 1. `Start > Windows Powershell > Windows Powershell`
 
