@@ -88,7 +88,7 @@ Zunächst musst Du die Windows Powershell starten:
 
 2. Wechsele in den Ordner, in dem sich die Powershell-Skripte aus diesem Repository befinden (z.B. `cd c:\davinci\powershell`)
 
-3. Tippe `uploadDavFiles.ps1 .\uploadDavFiles.params.json` ein.
+3. Tippe `.\uploadDavFiles.ps1 .\uploadDavFiles.params.json` ein.
 
 ## Automation
 
