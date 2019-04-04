@@ -22,6 +22,8 @@ Das Skript `restartDavServer.ps1` startet den Windows-Dienst des DAVINCI SERVER 
 
 Lege eine Kopie der Datei `restartDavServer.params.template.json` an, editiere den Inhalt und speichere die Datei unter dem Namen `restartDavServer.params.json`. 
 
+Hinweis: Die Konfigurationsdatei ist eine [JSON](https://www.json.org)-Datei. Das Zeichen `\` hat dabei eine spezielle Bedeutung und muss für Pfadangaben gedoppelt `\\` werden. 
+
 Das Ergebnis könnte wie folgt aussehen:
 
 ```json
