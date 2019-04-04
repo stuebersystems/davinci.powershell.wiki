@@ -1,6 +1,6 @@
 # DAVINCI Dateien auf FTP / WebDAV hochladen
 
-Du findest hier Details zum Skript `uploadDavFiles.ps1`. Dieses Skript erlaubt die Synchronisation von DAVINCI-Daten zwischen zwei DAVINCI Servern via [FTP](https://tools.ietf.org/html/rfc959) oder [WebDAV](https://tools.ietf.org/html/rfc4918).
+Du findest hier Details zum Skript `uploadDavFiles.ps1`. Dieses Skript erlaubt die Synchronisation von DAVINCI-Daten zwischen zwei DAVINCI Servern via [FTP](https://tools.ietf.org/html/rfc959), [WebDAV](https://tools.ietf.org/html/rfc4918) oder Netzwerkordner.
 
 ## Anwendungsfall
 
@@ -8,11 +8,11 @@ Ein DAVINCI SERVER in einem lokalen Verwaltungsnetz ohne Zugang von außen möch
 
 ## Wie funktioniert dieses Skript?
 
-Das Skript `uploadDavFiles.ps1` kopiert eine DAVINCI-Datei und die DAVINCI-User-Datei auf einen FTP-Server oder einen WebDAV-Server. Sie werden jeweils nur dann kopiert, wenn sie sich seit dem letzten erfolgreichen Hochladen verändert haben. Bei Fehlern wird eine E-Mail mit der Fehlermeldung an einen Administrator geschickt.
+Das Skript `uploadDavFiles.ps1` kopiert eine DAVINCI-Datei und die DAVINCI-User-Datei auf einen FTP-Server, einen WebDAV-Server oder in einen Netzwerkordner. Sie werden jeweils nur dann kopiert, wenn sie sich seit dem letzten erfolgreichen Hochladen verändert haben. Bei Fehlern wird eine E-Mail mit der Fehlermeldung an einen Administrator geschickt.
 
 ## Installation
 
-1. Ein funktionierender FTP-Server oder WebDAV-Server auf dem Zielcomputer wird benötigt. 
+1. Ein funktionierender FTP-Server oder WebDAV-Server auf dem Zielcomputer wird benötigt. Oder alternativ: Ein Netzwerkordner steht zur Verfügung.
 
 2. Eine lokale Installation des DAVINCI Servers wird benötigt.
 
@@ -23,6 +23,8 @@ Das Skript `uploadDavFiles.ps1` kopiert eine DAVINCI-Datei und die DAVINCI-User-
 ## Konfiguration des Powershell-Skripts
 
 Lege eine Kopie der Datei `uploadDavFiles.params.template.json` an, editiere den Inhalt und speichere die Datei unter dem Namen `uploadDavFiles.params.json`. 
+
+Hinweis: Die Konfigurationsdatei ist eine [JSON](https://www.json.org)-Datei. Das Zeichen `\` hat dabei eine spezielle Bedeutung und muss für Pfadangaben gedoppelt `\\` werden. 
 
 Das Ergebnis des Hochladens via FTP könnte wie folgt aussehen:
 
@@ -66,6 +68,35 @@ Das Ergebnis des Hochladens via WebDAV könnte wie folgt aussehen:
    },
    "WebDav" : {
       "Url" : "https://webdav.example.de",
+      "UserName" : "myUserName1",
+      "Password" : "myPassword1"
+   },
+   "Email" : {
+      "From" : "powershell@example.de",
+      "To" : "admin@example.de",
+      "SmtpServer" : "smtp.example.de",
+      "SmtpUserName" : "myUserName2",
+      "SmtpPassword" : "myPassword2",
+      "UseSsl" : true
+   }
+}
+```
+
+Das Ergebnis des Hochladens via Netzwerkordner könnte wie folgt aussehen:
+
+```json
+{
+   "DavFile" : {
+      "LocalPath" : "C:\\Users\\Public\\Documents\\Stueber Systems\\daVinci 6\\Arbeitsbereich\\DAV-2D7DCB8D-74A4-4513-82BD-0998FA85A25B.davinci",
+      "LastSucessfullUpload" : null
+   },
+   "DavUserFile" : {
+      "LocalPath" : "C:\\Users\\Public\\Documents\\Stueber Systems\\daVinci 6\\Arbeitsbereich\\daVinci.users",
+      "LastSucessfullUpload" : null
+   },
+   "Shared" : {
+      "DriveName" : "S",
+      "FolderName" : "\\\\server\\folder",
       "UserName" : "myUserName1",
       "Password" : "myPassword1"
    },
